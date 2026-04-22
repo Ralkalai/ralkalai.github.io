@@ -1,0 +1,38 @@
+---
+description: Publications - Rafa Alkalai
+menu: main
+title: Publications
+author: "Rafa Alkalai"
+---
+
+Below is a list of my publications and research contributions.
+
+---
+
+### The embryo game uncovers hidden cell behaviours for viability
+
+Maria Abou Chakra, Joshua Hislop, Ipek Egilmez, **Rafael Alkalai**, Omar Bashth, Kieran Maheden, Akash Gundagathi, Mo Ebrahimkhani, Nika Shakiba
+
+*Nature Communications* — In review (April 2026)
+
+Preprint available at [https://doi.org/10.21203/rs.3.rs-6430943/v1](https://doi.org/10.21203/rs.3.rs-6430943/v1)
+
+---
+
+### A Well-Told Story: Challenges and Achievements in Fundraising for Incentivized Resources in Lagoa de Itaenga Municipality 2020–2025
+
+Cristiane Felix dos Santos, Helena Rondon, **Rafael Alkalai** *(Data Analyst)*
+
+*Zoom Social* (2026) — ISBN: 978-65-979024-0-8
+
+I generated all plots and collated and cleaned data into two datasets used for analysis and visualization of resource capture outcomes in the municipality.
+
+---
+
+### Final Report — Quantitative and Qualitative Study: Evaluation of the Think Big Program 2020
+
+Helena Rondon, Martina Rillo Ortega, Antonio Luiz Silva, Marcia Tomazinho, Denise Castro, **Rafael Alkalai** *(Technical Team — Data Analyst)*
+
+*Instituto Fonte / Fundação Telefônica Vivo* (2020)
+
+I contributed quantitative and qualitative analysis supporting evaluation of the Think Big social entrepreneurship education program for at-risk youth in Brazil.
