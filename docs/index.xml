@@ -12,18 +12,9 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>/books/</guid>
-      <description>Bookshelf Below is a list of some of my favorite reads, this is not a comprehensive list nor is it static. You will also find what I’m currently enjoying.
-Currently reading I am currently reading Finding The Mother Tree by Dr. Suzanne Simard. This fantastic memoir was written by UBC Professor Dr. Suzanne Simard on her journey uncovering some fantastical truths about our forests.
- Books I have enjoyed  Braiding Sweetgrass by Robin Wall Kimmerer</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>/music/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/music/</guid>
-      <description>Under construction. Return later for some music recommendations!</description>
+      <description>Bookshelf Below is a list of some of my favorite reads. This is not a comprehensive list nor is it static.
+Books I have enjoyed  Braiding Sweetgrass by Robin Wall Kimmerer
+It was through reading and discovering Dr. Kimmerer’s work that I felt my concerns about science and its methods be explained to me in a language of permission. As a budding biologist, reading this incredible work opened my eyes to a criticism of scientific thought I had failed to put into words.</description>
     </item>
     
     <item>
@@ -32,8 +23,42 @@ Currently reading I am currently reading Finding The Mother Tree by Dr. Suzanne
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>/about/</guid>
-      <description>Born and raised in Recife (Brazil) I now live in Vancouver on the traditional, unceded, and occupied territory of the xʷməθkʷəy̓əm, Sḵwx̱wú7mesh, and səlilwətaɬ peoples. After many years in Recife, I was granted the opportunity to finish my secondary education at the United World College Costa Rica, where I fell in love with the study of biodiversity at multiple scales.
-Although currently I’m just an undergraduate student, I intend on pursuing a career in academic research and teaching.</description>
+      <description>Born and raised in Recife, Brazil, I now live in Vancouver on the traditional, unceded, and occupied territory of the xʷməθkʷəy̓əm, Sḵwx̱wú7mesh, and səlilwətaɬ peoples. After many years in Recife, I had the opportunity to finish my secondary education at the United World College Costa Rica, where I fell in love with the study of biodiversity at multiple scales. That love followed me to the University of British Columbia, where I completed a B.</description>
+    </item>
+    
+    <item>
+      <title>CV</title>
+      <link>/cv/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>/cv/</guid>
+      <description> Curriculum Vitae Below is my current CV. You can view it directly or download it as a PDF using the link below.
+Download CV (PDF)
+Last updated: February 2026
+ </description>
+    </item>
+    
+    <item>
+      <title>Music</title>
+      <link>/music/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>/music/</guid>
+      <description>Music is a big part of my life. Below are some albums I keep coming back to — a non-exhaustive and ever-changing list. If you have recommendations, please reach out!
+     </description>
+    </item>
+    
+    <item>
+      <title>Publications</title>
+      <link>/publications/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>/publications/</guid>
+      <description>Publications The embryo game uncovers hidden cell behaviours for viability Maria Abou Chakra, Joshua Hislop, Ipek Egilmez, Rafael Alkalai, Omar Bashth, Kieran Maheden, Akash Gundagathi, Mo Ebrahimkhani, Nika Shakiba
+Nature Communications — In review (April 2025)
+Preprint available at https://doi.org/10.21203/rs.3.rs-6430943/v1
+ A Well-Told Story: Challenges and Achievements in Fundraising for Incentivized Resources in Lagoa de Itaenga Municipality 2020–2025 Cristiane Felix dos Santos, Helena Rondon, Rafael Alkalai (Data Analyst)
+Zoom Social (2026) — ISBN: 978-65-979024-0-8</description>
     </item>
     
   </channel>

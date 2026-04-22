@@ -4,11 +4,15 @@
   <url>
     <loc>/books/</loc>
   </url><url>
-    <loc>/music/</loc>
-  </url><url>
     <loc>/about/</loc>
   </url><url>
     <loc>/categories/</loc>
+  </url><url>
+    <loc>/cv/</loc>
+  </url><url>
+    <loc>/music/</loc>
+  </url><url>
+    <loc>/publications/</loc>
   </url><url>
     <loc>/tags/</loc>
   </url><url>
